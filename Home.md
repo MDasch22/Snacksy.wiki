@@ -2,7 +2,7 @@
 
 [Snacksy](https://snacksy.herokuapp.com/) is a clone of [Etsy](https://www.etsy.com/), the popular application that allows users to buy and sell a variety of items as well as leave reviews for their purchases. Snacksy is an application that focuses on snacks! It allows users to list any snack they'd like to sell, and they can also purchase their favorite snacks and leave reviews for them.
 
-## [Feature List](https://github.com/joshsalcido/Snacksy/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/MDasch22/Snacksy/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## [Database Schema](https://github.com/joshsalcido/Snacksy/wiki/DataBase-Schema)
