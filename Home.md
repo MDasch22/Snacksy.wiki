@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP
 ## [Database Schema](https://github.com/MDasch22/Snacksy/wiki/Database-Schema)
 Schema of the SQLAlchemy Database 
 
-## [User Stories](https://github.com/joshsalcido/Snacksy/wiki/User-Stories)
+## [User Stories](https://github.com/MDasch22/Snacksy/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [State Shape](https://github.com/joshsalcido/Snacksy/wiki/State-Shape)
